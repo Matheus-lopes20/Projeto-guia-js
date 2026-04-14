@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white
+}
+
+.light {
+    background: #f1f5f9;
+    color: black
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #020617
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px
+}
+
+.card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3)
+}
+
+.codigo {
+    background: black;
+    color: #00ff88;
+    padding: 10px;
+    border-radius: 8px;
+    white-space: pre-wrap
+}
+
+button {
+    margin: 5px;
+    padding: 8px;
+    cursor: pointer
+}
+
+.output {
+    margin-top: 10px;
+    background: #020617;
+    padding: 10px;
+    border-radius: 8px;
+    min-height: 20px
+}

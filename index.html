@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Playground</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>JavaScript Playground</h1>
+        <button onclick="toggleTema()">🌙</button>
+    </header>
+
+    <main class="grid">
+
+        <div class="card">
+            <h3>Soma</h3>
+            <pre class="codigo">console.log(2 + 3);</pre>
+            <button onclick="executar(this)">▶️ Executar</button>
+            <button onclick="copiarTexto(this)">📋 Copiar</button>
+            <div class="output"></div>
+        </div>
+
+        <div class="card">
+            <h3>Array map</h3>
+            <pre class="codigo">let arr=[1,2,3];console.log(arr.map(n=>n*2));</pre>
+            <button onclick="executar(this)">▶️ Executar</button>
+            <button onclick="copiarTexto(this)">📋 Copiar</button>
+            <div class="output"></div>
+        </div>
+
+        <div class="card">
+            <h3>Função</h3>
+            <pre class="codigo">function soma(a,b){return a+b} console.log(soma(5,5));</pre>
+            <button onclick="executar(this)">▶️ Executar</button>
+            <button onclick="copiarTexto(this)">📋 Copiar</button>
+            <div class="output"></div>
+        </div>
+
+        <div class="card">
+            <h3>Objeto</h3>
+            <pre class="codigo">let p={nome:"Matheus"};console.log(p.nome);</pre>
+            <button onclick="executar(this)">▶️ Executar</button>
+            <button onclick="copiarTexto(this)">📋 Copiar</button>
+            <div class="output"></div>
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
